@@ -12,4 +12,12 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0001-two-sum) |
+## Linked List
+|  |
+| ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0025-reverse-nodes-in-k-group) |
+## Recursion
+|  |
+| ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0025-reverse-nodes-in-k-group) |
 <!---LeetCode Topics End-->
