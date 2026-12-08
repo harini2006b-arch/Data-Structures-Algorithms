@@ -37,4 +37,24 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
+## Depth-First Search
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0207-course-schedule) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0207-course-schedule) |
+## Graph Theory
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0207-course-schedule) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
