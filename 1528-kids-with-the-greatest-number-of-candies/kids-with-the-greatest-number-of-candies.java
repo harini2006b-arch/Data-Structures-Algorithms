@@ -1,22 +1,22 @@
-import java.util.ArrayList;
 class Solution {
     public List<Boolean> kidsWithCandies(int[] candies, int extraCandies) {
-        int maxcandy=0;
-        for(int c:candies){
-            if(c>maxcandy){
-                maxcandy=c;
+        int max=candies[0];
+        for(int i=1;i<candies.length;i++){
+            if(candies[i]>=max){
+                max=candies[i];
             }
         }
-     List<Boolean>result =new ArrayList<Boolean>();
-     for(int c:candies){
-        if(c+extraCandies>=maxcandy){
-            result.add(true);
+        List<Boolean>list=new ArrayList<>();
+        for(int i=0;i<candies.length;i++){
+            if(candies[i]+extraCandies >= max){
+                list.add(true);
+            }
+            else{
+                list.add(false);
+            }
         }
-        else{
-            result.add(false);
+        return list;
 
-        }
-     }
-        return result;
+        
     }
 }
