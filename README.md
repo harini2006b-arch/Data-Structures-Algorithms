@@ -40,6 +40,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0098-validate-binary-search-tree) |
 | [0207-course-schedule](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0207-course-schedule) |
 ## Breadth-First Search
 |  |
@@ -57,4 +58,16 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0207-course-schedule) |
+## Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0098-validate-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0098-validate-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
