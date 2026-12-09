@@ -16,6 +16,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | ------- |
 | [0001-two-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0001-two-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 ## Linked List
 |  |
 | ------- |
@@ -79,4 +80,12 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
+## String
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
