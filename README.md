@@ -31,6 +31,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
+| [0165-compare-version-numbers](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0165-compare-version-numbers) |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 ## Dynamic Programming
 |  |
@@ -86,6 +87,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 ## String
 |  |
 | ------- |
+| [0165-compare-version-numbers](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0165-compare-version-numbers) |
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 ## Counting
 |  |
