@@ -89,6 +89,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0006-zigzag-conversion) |
 | [0165-compare-version-numbers](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0165-compare-version-numbers) |
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 ## Counting
