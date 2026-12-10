@@ -10,6 +10,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0001-two-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0134-gas-station](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0134-gas-station) |
+| [0303-range-sum-query-immutable](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -115,4 +116,12 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0134-gas-station) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
