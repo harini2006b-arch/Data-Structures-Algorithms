@@ -91,6 +91,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | ------- |
 | [0006-zigzag-conversion](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0006-zigzag-conversion) |
 | [0165-compare-version-numbers](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0165-compare-version-numbers) |
+| [0171-excel-sheet-column-number](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0171-excel-sheet-column-number) |
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 ## Counting
 |  |
@@ -125,4 +126,8 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0303-range-sum-query-immutable) |
+## Math
+|  |
+| ------- |
+| [0171-excel-sheet-column-number](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0171-excel-sheet-column-number) |
 <!---LeetCode Topics End-->
