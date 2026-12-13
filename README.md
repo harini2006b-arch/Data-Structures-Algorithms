@@ -8,6 +8,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0001-two-sum) |
+| [0039-combination-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0134-gas-station](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0134-gas-station) |
 | [0300-longest-increasing-subsequence](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0300-longest-increasing-subsequence) |
@@ -143,4 +144,8 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0062-unique-paths) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
