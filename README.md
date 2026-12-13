@@ -40,6 +40,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0062-unique-paths) |
 | [0300-longest-increasing-subsequence](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0300-longest-increasing-subsequence) |
 ## Stack
 |  |
@@ -132,9 +133,14 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0062-unique-paths) |
 | [0171-excel-sheet-column-number](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0171-excel-sheet-column-number) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0300-longest-increasing-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
