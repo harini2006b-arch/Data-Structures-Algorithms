@@ -15,6 +15,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0303-range-sum-query-immutable](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
+| [0416-partition-equal-subset-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Hash Table
 |  |
@@ -43,6 +44,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0062-unique-paths) |
 | [0300-longest-increasing-subsequence](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0300-longest-increasing-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0416-partition-equal-subset-sum) |
 ## Stack
 |  |
 | ------- |
@@ -148,4 +150,12 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0039-combination-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
