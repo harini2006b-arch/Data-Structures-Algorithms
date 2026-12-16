@@ -17,6 +17,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0347-top-k-frequent-elements](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0416-partition-equal-subset-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0416-partition-equal-subset-sum) |
+| [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Hash Table
@@ -27,6 +28,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0347-top-k-frequent-elements](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
+| [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
 ## Linked List
 |  |
@@ -144,11 +146,13 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
 ## Math
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0062-unique-paths) |
 | [0171-excel-sheet-column-number](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0171-excel-sheet-column-number) |
+| [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -185,4 +189,8 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0139-word-break) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
