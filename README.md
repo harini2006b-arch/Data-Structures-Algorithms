@@ -42,6 +42,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0165-compare-version-numbers](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0165-compare-version-numbers) |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
+| [0443-string-compression](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0443-string-compression) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -107,6 +108,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0165-compare-version-numbers](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0165-compare-version-numbers) |
 | [0171-excel-sheet-column-number](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0171-excel-sheet-column-number) |
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
+| [0443-string-compression](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0443-string-compression) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
 | [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 ## Counting
