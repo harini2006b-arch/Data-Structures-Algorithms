@@ -51,6 +51,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
+| [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -103,6 +104,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0171-excel-sheet-column-number](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0171-excel-sheet-column-number) |
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
+| [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 ## Counting
 |  |
 | ------- |
@@ -161,4 +163,8 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0416-partition-equal-subset-sum) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
