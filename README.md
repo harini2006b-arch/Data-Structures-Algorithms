@@ -115,6 +115,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0443-string-compression](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0443-string-compression) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
 | [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
+| [1108-defanging-an-ip-address](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1108-defanging-an-ip-address) |
 ## Counting
 |  |
 | ------- |
