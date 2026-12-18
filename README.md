@@ -20,6 +20,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0416-partition-equal-subset-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
+| [1002-find-common-characters](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1002-find-common-characters) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Hash Table
 |  |
@@ -31,6 +32,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 | [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
+| [1002-find-common-characters](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1002-find-common-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -114,6 +116,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0443-string-compression) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
+| [1002-find-common-characters](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1108-defanging-an-ip-address) |
 ## Counting
