@@ -118,6 +118,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0443-string-compression) |
 | [0767-reorganize-string](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0767-reorganize-string) |
+| [0784-letter-case-permutation](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0784-letter-case-permutation) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
@@ -178,6 +179,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0039-combination-sum) |
+| [0784-letter-case-permutation](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0784-letter-case-permutation) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -206,4 +208,8 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0784-letter-case-permutation](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0784-letter-case-permutation) |
 <!---LeetCode Topics End-->
