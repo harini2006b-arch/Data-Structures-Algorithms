@@ -22,6 +22,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1002-find-common-characters) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1470-shuffle-the-array](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1470-shuffle-the-array) |
 | [1920-build-array-from-permutation](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1920-build-array-from-permutation) |
 ## Hash Table
 |  |
