@@ -1,14 +1,15 @@
 class Solution {
     public int[] shuffle(int[] nums, int n) {
-        int h=nums.length;
-        int res[]=new int[h];
+        int arr[]=new int[nums.length];
         int index=0;
         for(int i=0;i<n;i++){
-            res[index]=nums[i];
+            arr[index]=nums[i];
             index++;
-            res[index]=nums[i+n];
+            arr[index]=nums[i+n];
             index++;
         }
-        return res;
+        return arr;
     }
 }
+
+
