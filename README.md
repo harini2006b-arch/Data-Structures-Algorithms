@@ -31,6 +31,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 | [0523-continuous-subarray-sum](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0523-continuous-subarray-sum) |
+| [0763-partition-labels](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0767-reorganize-string) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1002-find-common-characters) |
@@ -49,6 +50,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0165-compare-version-numbers](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0165-compare-version-numbers) |
 | [0349-intersection-of-two-arrays](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0443-string-compression) |
+| [0763-partition-labels](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0763-partition-labels) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -117,6 +119,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [0171-excel-sheet-column-number](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0171-excel-sheet-column-number) |
 | [0383-ransom-note](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0443-string-compression) |
+| [0763-partition-labels](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0767-reorganize-string) |
 | [0784-letter-case-permutation](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0784-letter-case-permutation) |
 | [0929-unique-email-addresses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0929-unique-email-addresses) |
@@ -151,6 +154,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | ------- |
 | [0045-jump-game-ii](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0045-jump-game-ii) |
 | [0134-gas-station](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0134-gas-station) |
+| [0763-partition-labels](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0767-reorganize-string) |
 ## Design
 |  |
