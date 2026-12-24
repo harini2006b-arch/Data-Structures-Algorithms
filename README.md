@@ -68,6 +68,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/0042-trapping-rain-water) |
 | [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -129,6 +130,7 @@ The purpose of this repository is to improve problem-solving skills, strengthen 
 | [1002-find-common-characters](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1108-defanging-an-ip-address) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/harini2006b-arch/Data-Structures-Algorithms/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Counting
 |  |
 | ------- |
